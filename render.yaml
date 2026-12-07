@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: tahadi-alqimmah
+    runtime: python
+    buildCommand: python -m py_compile server.py
+    startCommand: python server.py
+    numInstances: 1
